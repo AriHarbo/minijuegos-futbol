@@ -86,7 +86,7 @@ export default function Home() {
             ⚽ Minijuegos Futboleros
           </h1>
           <p className="text-xl text-gray-300">
-            Jugá online con tus amigos y demostrá quién sabe más de fútbol
+            Jugá online con tus amigos
           </p>
         </div>
 

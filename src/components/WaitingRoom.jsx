@@ -36,13 +36,6 @@ export default function WaitingRoom() {
     return () => unsubscribe();
   }, [idSala, navigate]);
 
-  const copiarLink = () => {
-    const link = `${window.location.origin}/sala/${idSala}`;
-    navigator.clipboard.writeText(link);
-    setCopiado(true);
-    setTimeout(() => setCopiado(false), 2000);
-  };
-
   const handleIniciarJuego = async () => {
     try {
       await iniciarJuego(idSala);
@@ -100,12 +93,6 @@ export default function WaitingRoom() {
                 {idSala}
               </p>
             </div>
-            <button
-              onClick={copiarLink}
-              className="bg-green-500 text-white px-6 py-4 rounded-lg font-bold hover:bg-green-600 transition"
-            >
-              {copiado ? '✓ Copiado' : '📋 Copiar Link'}
-            </button>
           </div>
           <p className="text-center text-gray-600 mt-4">
             Compartí este código o link con tu amigo
